@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "trading212-api": {
+      "source": "trading212-labs/agent-skills",
+      "sourceType": "github",
+      "computedHash": "451aaf25f9e09025d93b891f4864d421fa7c8a77fd3a270cae97caa490792d90"
+    }
+  }
+}

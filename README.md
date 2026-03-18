@@ -65,6 +65,8 @@ export T212_API_KEY="your-api-key"
 export T212_API_SECRET="your-api-secret"
 
 #Environment
+export T212_API_KEY_INVEST="your-invest-api-key"
+export T212_API_SECRET_INVEST="your-invest-api-secret"
 export T212_ENV="live"   # optional; default is "live"; use "demo" for paper trading
 ```
 
