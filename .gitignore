@@ -61,3 +61,6 @@ Thumbs.db
 .cache
 *.local
 local-marketplace/
+
+# Local tool settings
+.claude/
